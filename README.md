@@ -1,78 +1,51 @@
-# Hi there, I'm Mathaba Hassan 👋
+# Hi, I'm Mathaba Hassan 👋
 
-Welcome to my GitHub profile! I'm a Software Engineering student at UTM with a passion for solving real-world problems through technology — especially in areas like mental health, education, and social impact.
+Software Engineering student at Universiti Teknologi Malaysia (UTM), CGPA 3.93, Dean's List. I build web and mobile apps, and I came to code through maths and statistics, so I still reach for the maths first.
 
----
+**Open to a software engineering or data internship from August 2027.**
 
-## 📌 About Me
-
-🎓 Dual-background in Computer Science & Statistics  
-🌍 FACE-IT Exchange Program Alum – Universitas Brawijaya (2024)  
-🧠 Passionate about building systems that help people live better, healthier lives  
-📊 Obsessed with math and statistics — and deeply excited about applying them through code to uncover insights and drive change.
+[Portfolio](https://mathabahassan.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mathaba-hassan-541a07221/) · [mathababhassan@gmail.com](mailto:mathababhassan@gmail.com)
 
 ---
 
-## 🎯 Goals
+## Live projects
 
-I'm passionate about data science, statistical modeling, and digital wellness. My goal is to build technology that not only works — but *matters*.
+| Project | What it is | Built with |
+| --- | --- | --- |
+| **[ISS Sudan](https://isssudan.com)** | A bilingual Arabic and English website for Sudanese students at UTM, with full right-to-left layouts. I built the Visa and About pages and the 3D Earth. | Next.js, TypeScript, Three.js, GSAP |
+| **[Living Masterplan](https://living-masterplan-beta.vercel.app)** | A map and 3D tool for exploring how township assets are used. I built the map and 3D frontend. **Top 10 finalist, Sime Darby Property University Hackathon 2026.** [Code](https://github.com/chan050516-sudo/Living_Masterplan) | React, TypeScript, MapLibre, Three.js |
+| **[LidLab](https://lidlab.vercel.app)** | A realistic 3D eye you can paint eyeshadow on, under six kinds of light. | Three.js, React, TypeScript, PostgreSQL |
+| **[Deep Focus Voyage](https://deep-focus-voyage.vercel.app)** | A Pomodoro timer where every focus session takes you to the next stop of a journey, from the ocean floor to deep time. | JavaScript, HTML, CSS, SVG |
 
----
+## Mobile apps and AI
 
-## 💻 Recent Work
+- **[AutiLog](https://github.com/mathababhassan/autilog):** a care app for parents of autistic children and their therapists. A parent writes what happened in plain words, and an LLM turns it into a structured behaviour log. I was Scrum Master and built the AI pipeline. *Flutter, Firebase, Cloud Functions, Groq API*
+- **[RazakEvent](https://github.com/Leena17111/razakevent):** an event management app for a UTM residential college, with 4 user roles and 25 use cases. I was Product Owner, designed the database and led integration testing. *Flutter, Firebase, Stripe*
 
-### 🌱 Technology and Information System Projects & Labs
-- [DesignThinkingMindSync](https://github.com/mathababhassan/SECP1513-Design-Thinking-MindSync)
-- [Assignment1EYPoster](https://github.com/mathababhassan/EY-Poster-Group-04)
-- [Assignment2UTMDigital](https://github.com/mathababhassan/SECP1513-Industry-Visit-01-UTM-Digital)
-- [Assignment3AcademicReport](https://github.com/mathababhassan/SECP1513-Industry-Talk)
-- [Assignment4MagicX](https://github.com/mathababhassan/SECP1513-Industry-Visit-02-MagicX)
-- [LabPCAssembling](https://github.com/mathababhassan/SECP1513-PC-Assembling-Lab)
+## Data and machine learning
 
-### 💡 Subject-Based Projects
-- [MindSync](https://github.com/mathababhassan/MindSync) – A digital mental health platform for students, developed using Agile methods and SRS documentation.
-- [BusBookingSystem](https://github.com/mathababhassan/BusBookingSystem) – A relational database system for seat reservations and scheduling.
-- [MerantiOnlineOrderingSystem](https://github.com/mathababhassan/MerantiOnlineOrderingSystem) – A C++ online ordering system with order tracking features.
-- [N28BNetworkCommunicationLab](https://github.com/mathababhassan/N28BNetworkCommunicationLab) – A network design simulation for a campus lab setup using Wireshark and Cisco Packet Tracer.
+- **Robot predictive maintenance:** with AIROST Club UTM and DF Automation, I analysed motor data from autonomous mobile robots and trained models to flag abnormal behaviour and estimate remaining useful life. *Python, Jupyter, scikit-learn*
+- **[Smart Garbage Classifier](https://github.com/mathababhassan/smart-garbage-classifier):** point a webcam at a piece of rubbish and get its category. *Python, TensorFlow, OpenCV*
 
----
+## Working on now
 
-## 🧠 Leadership & Involvement
-
-- 🧠 Programme Committee Leader – IEEE Sudan (2022)  
-- 👩‍💻 Program Committee Member – IEEE University of Khartoum (2022–2023)  
+**OsteoVox**, my final year project: a voice-first clinical logging app for a hospital's orthopedic oncology department. The doctor speaks, the app proposes a structured note, and the doctor confirms it. Requirements and prototype first, development from March 2027.
 
 ---
 
-## 🏆 Achievements
+## What I work with
 
-- 🥈 **4th Place** – Techno Coding Competition, ISS Sudan @ UTM  
-- 🧠 **7th Place** – Integration Bee Challenge, IEEE University of Khartoum
+- **Languages:** TypeScript, JavaScript, Java, Python, Dart, SQL, C++
+- **Web:** React, Next.js, Spring MVC, Hibernate, Tailwind CSS
+- **3D and maps:** Three.js, MapLibre, Blender, GSAP
+- **Mobile and backend:** Flutter, Firebase, Cloud Functions, MySQL, PostgreSQL
+- **Testing and process:** Katalon Studio, test documentation, Agile/Scrum, UML
 
----
+## A few other things
 
-## 🚀 Skills & Technologies
-
-- **Languages**: HTML, CSS, JavaScript, PHP, SQL, C++, Python, R  
-- **Tools**: Git, GitHub, Visual Studio Code, Visual Studio, MySQL, Notion, Cisco Packet Tracer  
-- **Frameworks**: Bootstrap  
-- **Practices**: Agile Development, UML Modeling, SRS Documentation, Database Design
-
----
-
-## 🎮 Hobbies & Interests
-
-- Exploring statistics, mathematical modeling, and data visualization  
-- Solving real-world problems with tech  
-- Learning new programming languages and tools  
-- Cooking, baking, swimming, and reading  
-- Building tech that heals and helps
-
----
-
-## 🌐 Connect with Me
-
-📩 [mathababhassan@gmail.com](mailto:mathababhassan@gmail.com)  
-💼 [LinkedIn](https://www.linkedin.com/in/mathaba-hassan-541a07221/)  
-💻 [GitHub](https://github.com/mathababhassan)
-
+- Selected participant, KAIST School of Computing Global Preview Week 2026, South Korea
+- 4th place, ISS Sudan Technothon coding competition, UTM
+- 7th place, Integration Bee Challenge, IEEE University of Khartoum
+- Workshop Director at ISS Sudan UTM: ran a data analysis series on Excel, Python and Power BI for 115+ participants
+- Two years of statistics and computer science at the University of Khartoum before UTM
+- Away from the keyboard: cooking, baking, swimming and reading
