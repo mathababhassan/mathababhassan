@@ -8,14 +8,10 @@ Software Engineering student at Universiti Teknologi Malaysia (UTM). I build web
 
 ---
 
-## Live projects
+## Web projects
 
-| Project | What it is | Built with |
-| --- | --- | --- |
-| **[ISS Sudan](https://isssudan.com)** | A bilingual Arabic and English website for Sudanese students at UTM, with full right-to-left layouts. I built the Visa and About pages and the 3D Earth. | Next.js, TypeScript, Three.js, GSAP |
-| **[Living Masterplan](https://living-masterplan-beta.vercel.app)** | A map and 3D tool for exploring how township assets are used. I built the map and 3D frontend. **Top 10 finalist, Sime Darby Property University Hackathon 2026.** [Code](https://github.com/chan050516-sudo/Living_Masterplan) | React, TypeScript, MapLibre, Three.js |
-| **[LidLab](https://lidlab.vercel.app)** | A realistic 3D eye you can paint eyeshadow on, under six kinds of light. | Three.js, React, TypeScript, PostgreSQL |
-| **[Deep Focus Voyage](https://deep-focus-voyage.vercel.app)** | A Pomodoro timer where every focus session takes you to the next stop of a journey, from the ocean floor to deep time. | JavaScript, HTML, CSS, SVG |
+- **[ISS Sudan](https://isssudan.com):** a bilingual Arabic and English website for Sudanese students at UTM, with full right-to-left layouts. I built the Visa and About pages and the 3D Earth. *Next.js, TypeScript, Three.js, GSAP*
+- **Living Masterplan:** a map and 3D tool for exploring how township assets are used, built with my hackathon team. I built the map and 3D frontend. **Top 10 finalist, Sime Darby Property University Hackathon 2026.** *React, TypeScript, MapLibre, Three.js*
 
 ## Mobile apps and AI
 
