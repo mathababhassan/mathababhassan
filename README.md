@@ -1,10 +1,10 @@
 # Hi, I'm Mathaba Hassan 👋
 
-Software Engineering student at Universiti Teknologi Malaysia (UTM), CGPA 3.93, Dean's List. I build web and mobile apps, and I came to code through maths and statistics, so I still reach for the maths first.
+Software Engineering student at Universiti Teknologi Malaysia (UTM). I build web and mobile apps, and I came to code through maths and statistics, so I still reach for the maths first.
 
 **Open to a software engineering or data internship from August 2027.**
 
-[Portfolio](https://mathabahassan.vercel.app) · [LinkedIn](https://www.linkedin.com/in/mathaba-hassan-541a07221/) · [mathababhassan@gmail.com](mailto:mathababhassan@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/mathaba-hassan-541a07221/) · [mathababhassan@gmail.com](mailto:mathababhassan@gmail.com)
 
 ---
 
@@ -26,10 +26,6 @@ Software Engineering student at Universiti Teknologi Malaysia (UTM), CGPA 3.93, 
 
 - **Robot predictive maintenance:** with AIROST Club UTM and DF Automation, I analysed motor data from autonomous mobile robots and trained models to flag abnormal behaviour and estimate remaining useful life. *Python, Jupyter, scikit-learn*
 - **[Smart Garbage Classifier](https://github.com/mathababhassan/smart-garbage-classifier):** point a webcam at a piece of rubbish and get its category. *Python, TensorFlow, OpenCV*
-
-## Working on now
-
-**OsteoVox**, my final year project: a voice-first clinical logging app for a hospital's orthopedic oncology department. The doctor speaks, the app proposes a structured note, and the doctor confirms it. Requirements and prototype first, development from March 2027.
 
 ---
 
