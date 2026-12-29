@@ -11,7 +11,7 @@ Software Engineering student at Universiti Teknologi Malaysia (UTM). I build web
 ## Web projects
 
 - **[ISS Sudan](https://isssudan.com):** a bilingual Arabic and English website for Sudanese students at UTM, with full right-to-left layouts. I built the Visa and About pages and the 3D Earth. *Next.js, TypeScript, Three.js, GSAP*
-- **Living Masterplan:** a map and 3D tool for exploring how township assets are used, built with my hackathon team. I built the map and 3D frontend. **Top 10 finalist, Sime Darby Property University Hackathon 2026.** *React, TypeScript, MapLibre, Three.js*
+- **[Living Masterplan](https://living-masterplan-beta.vercel.app):** a map and 3D tool for exploring how township assets are used, built with my hackathon team. I built the map and 3D frontend. **Top 10 finalist, Sime Darby Property University Hackathon 2026.** [Code](https://github.com/chan050516-sudo/Living_Masterplan) *React, TypeScript, MapLibre, Three.js*
 
 ## Mobile apps and AI
 
